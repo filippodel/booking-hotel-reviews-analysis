@@ -1,0 +1,188 @@
+{
+  "rows_clean": 515212,
+  "hotels": 1494,
+  "reviewer_profiles": 6356,
+  "date_min": "2015-08-04",
+  "date_max": "2017-08-03",
+  "avg_reviewer_score": 8.395531742273084,
+  "avg_average_score": 8.397766938658261,
+  "top_nat": [
+    {
+      "nationality": "United Kingdom",
+      "reviews": 245110
+    },
+    {
+      "nationality": "United States of America",
+      "reviews": 35349
+    },
+    {
+      "nationality": "Australia",
+      "reviews": 21648
+    },
+    {
+      "nationality": "Ireland",
+      "reviews": 14814
+    },
+    {
+      "nationality": "United Arab Emirates",
+      "reviews": 10229
+    },
+    {
+      "nationality": "Saudi Arabia",
+      "reviews": 8940
+    },
+    {
+      "nationality": "Netherlands",
+      "reviews": 8757
+    },
+    {
+      "nationality": "Switzerland",
+      "reviews": 8669
+    },
+    {
+      "nationality": "Germany",
+      "reviews": 7929
+    },
+    {
+      "nationality": "Canada",
+      "reviews": 7883
+    }
+  ],
+  "top_city": [
+    {
+      "city": "London",
+      "reviews": 262298
+    },
+    {
+      "city": "Barcelona",
+      "reviews": 60149
+    },
+    {
+      "city": "Paris",
+      "reviews": 59413
+    },
+    {
+      "city": "Amsterdam",
+      "reviews": 57211
+    },
+    {
+      "city": "Vienna",
+      "reviews": 38937
+    },
+    {
+      "city": "Milan",
+      "reviews": 37204
+    }
+  ],
+  "uk": [
+    {
+      "group": "Other",
+      "count": 270102,
+      "mean": 8.312941777550703
+    },
+    {
+      "group": "UK",
+      "count": 245110,
+      "mean": 8.486542776712497
+    }
+  ],
+  "best_hotels": [
+    {
+      "Hotel_Name": "Hotel Casa Camper",
+      "city": "Barcelona",
+      "Average_Score": 9.6,
+      "reviews": 301,
+      "avg_reviewer_score": 9.718936877076413
+    },
+    {
+      "Hotel_Name": "Hotel The Serras",
+      "city": "Barcelona",
+      "Average_Score": 9.6,
+      "reviews": 213,
+      "avg_reviewer_score": 9.623474178403757
+    },
+    {
+      "Hotel_Name": "Haymarket Hotel",
+      "city": "London",
+      "Average_Score": 9.6,
+      "reviews": 121,
+      "avg_reviewer_score": 9.590909090909092
+    },
+    {
+      "Hotel_Name": "H10 Casa Mimosa 4 Sup",
+      "city": "Barcelona",
+      "Average_Score": 9.6,
+      "reviews": 116,
+      "avg_reviewer_score": 9.660344827586206
+    },
+    {
+      "Hotel_Name": "41",
+      "city": "London",
+      "Average_Score": 9.6,
+      "reviews": 103,
+      "avg_reviewer_score": 9.711650485436893
+    },
+    {
+      "Hotel_Name": "The Soho Hotel",
+      "city": "London",
+      "Average_Score": 9.5,
+      "reviews": 157,
+      "avg_reviewer_score": 9.597452229299362
+    },
+    {
+      "Hotel_Name": "Mercer Hotel Barcelona",
+      "city": "Barcelona",
+      "Average_Score": 9.5,
+      "reviews": 146,
+      "avg_reviewer_score": 9.467123287671233
+    },
+    {
+      "Hotel_Name": "Waldorf Astoria Amsterdam",
+      "city": "Amsterdam",
+      "Average_Score": 9.5,
+      "reviews": 142,
+      "avg_reviewer_score": 9.535211267605634
+    },
+    {
+      "Hotel_Name": "Charlotte Street Hotel",
+      "city": "London",
+      "Average_Score": 9.5,
+      "reviews": 141,
+      "avg_reviewer_score": 9.488652482269504
+    },
+    {
+      "Hotel_Name": "Ham Yard Hotel",
+      "city": "London",
+      "Average_Score": 9.5,
+      "reviews": 141,
+      "avg_reviewer_score": 9.487943262411347
+    }
+  ],
+  "length_cat": [
+    {
+      "score_category": "Average",
+      "count": 56487,
+      "mean": 44.173863012728596,
+      "median": 29.0
+    },
+    {
+      "score_category": "Excellent",
+      "count": 293213,
+      "mean": 29.731778604632126,
+      "median": 20.0
+    },
+    {
+      "score_category": "Good",
+      "count": 134872,
+      "mean": 33.82746604187674,
+      "median": 22.0
+    },
+    {
+      "score_category": "Poor",
+      "count": 30640,
+      "mean": 51.503426892950394,
+      "median": 33.0
+    }
+  ],
+  "corr_length_score": -0.16802108787825634
+}

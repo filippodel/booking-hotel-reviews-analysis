@@ -1,0 +1,47 @@
+erDiagram
+    HOTELS ||--o{ REVIEWS : receives
+    REVIEWERS ||--o{ REVIEWS : writes
+    HOTELS ||--|| HOTEL_STATS : has
+
+    HOTELS {
+        INTEGER hotel_id PK
+        TEXT Hotel_Name
+        TEXT Hotel_Address
+        TEXT city
+        TEXT country
+        REAL lat
+        REAL lng
+        REAL Average_Score
+        INTEGER Total_Number_of_Reviews
+    }
+
+    REVIEWERS {
+        INTEGER reviewer_id PK
+        TEXT Reviewer_Nationality
+        INTEGER Total_Number_of_Reviews_Reviewer_Has_Given
+    }
+
+    REVIEWS {
+        INTEGER review_id PK
+        INTEGER hotel_id FK
+        INTEGER reviewer_id FK
+        TEXT Review_Date
+        REAL Reviewer_Score
+        TEXT Negative_Review
+        TEXT Positive_Review
+        TEXT Tags
+        INTEGER review_year
+        INTEGER review_month
+        INTEGER review_length
+        INTEGER sentiment_word_balance
+        TEXT score_category
+    }
+
+    HOTEL_STATS {
+        INTEGER hotel_id PK, FK
+        INTEGER calculated_reviews
+        REAL avg_reviewer_score
+        REAL avg_average_score
+        REAL avg_review_length
+        REAL avg_sentiment_balance
+    }

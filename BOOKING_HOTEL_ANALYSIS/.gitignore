@@ -1,0 +1,22 @@
+__pycache__/
+.ipynb_checkpoints/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+ 
+# Dataset originale
+Hotel_Reviews.csv
+data/Hotel_Reviews.csv
+
+# Database e file pesanti
+*.sqlite
+*.db
+
+# File temporanei Python/Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

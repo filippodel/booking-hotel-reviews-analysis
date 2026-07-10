@@ -1,0 +1,101 @@
+
+digraph ERD {
+    graph [
+        rankdir=LR,
+        bgcolor="white",
+        pad="0.5",
+        nodesep="0.9",
+        ranksep="1.1",
+        splines=ortho,
+        fontname="Helvetica"
+    ];
+
+    node [
+        shape=plain,
+        fontname="Helvetica"
+    ];
+
+    edge [
+        fontname="Helvetica",
+        fontsize=11,
+        color="#34495E",
+        penwidth=1.8,
+        arrowsize=0.8
+    ];
+
+    hotels [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7" COLOR="#1F4E79">
+        <TR><TD BGCOLOR="#1F4E79"><FONT COLOR="white"><B>hotels</B></FONT></TD></TR>
+        <TR><TD ALIGN="LEFT"><B>PK</B> hotel_id</TD></TR>
+        <TR><TD ALIGN="LEFT">Hotel_Name</TD></TR>
+        <TR><TD ALIGN="LEFT">Hotel_Address</TD></TR>
+        <TR><TD ALIGN="LEFT">city</TD></TR>
+        <TR><TD ALIGN="LEFT">country</TD></TR>
+        <TR><TD ALIGN="LEFT">lat</TD></TR>
+        <TR><TD ALIGN="LEFT">lng</TD></TR>
+        <TR><TD ALIGN="LEFT">Average_Score</TD></TR>
+        <TR><TD ALIGN="LEFT">Total_Number_of_Reviews</TD></TR>
+    </TABLE>
+    >];
+
+    reviewers [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7" COLOR="#7D3C98">
+        <TR><TD BGCOLOR="#7D3C98"><FONT COLOR="white"><B>reviewers</B></FONT></TD></TR>
+        <TR><TD ALIGN="LEFT"><B>PK</B> reviewer_id</TD></TR>
+        <TR><TD ALIGN="LEFT">Reviewer_Nationality</TD></TR>
+        <TR><TD ALIGN="LEFT">Total_Number_of_Reviews_Reviewer_Has_Given</TD></TR>
+    </TABLE>
+    >];
+
+    reviews [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7" COLOR="#117A65">
+        <TR><TD BGCOLOR="#117A65"><FONT COLOR="white"><B>reviews</B></FONT></TD></TR>
+        <TR><TD ALIGN="LEFT"><B>PK</B> review_id</TD></TR>
+        <TR><TD ALIGN="LEFT"><B>FK</B> hotel_id</TD></TR>
+        <TR><TD ALIGN="LEFT"><B>FK</B> reviewer_id</TD></TR>
+        <TR><TD ALIGN="LEFT">Review_Date</TD></TR>
+        <TR><TD ALIGN="LEFT">Reviewer_Score</TD></TR>
+        <TR><TD ALIGN="LEFT">Negative_Review</TD></TR>
+        <TR><TD ALIGN="LEFT">Positive_Review</TD></TR>
+        <TR><TD ALIGN="LEFT">Tags</TD></TR>
+        <TR><TD ALIGN="LEFT">review_year</TD></TR>
+        <TR><TD ALIGN="LEFT">review_month</TD></TR>
+        <TR><TD ALIGN="LEFT">review_length</TD></TR>
+        <TR><TD ALIGN="LEFT">sentiment_word_balance</TD></TR>
+        <TR><TD ALIGN="LEFT">score_category</TD></TR>
+    </TABLE>
+    >];
+
+    hotel_stats [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7" COLOR="#B9770E">
+        <TR><TD BGCOLOR="#B9770E"><FONT COLOR="white"><B>hotel_stats</B></FONT></TD></TR>
+        <TR><TD ALIGN="LEFT"><B>PK/FK</B> hotel_id</TD></TR>
+        <TR><TD ALIGN="LEFT">calculated_reviews</TD></TR>
+        <TR><TD ALIGN="LEFT">avg_reviewer_score</TD></TR>
+        <TR><TD ALIGN="LEFT">avg_average_score</TD></TR>
+        <TR><TD ALIGN="LEFT">avg_review_length</TD></TR>
+        <TR><TD ALIGN="LEFT">avg_sentiment_balance</TD></TR>
+    </TABLE>
+    >];
+
+    hotels -> reviews [
+        label="1 : N",
+        taillabel="1",
+        headlabel="N",
+        labeldistance=2.2
+    ];
+
+    reviewers -> reviews [
+        label="1 : N",
+        taillabel="1",
+        headlabel="N",
+        labeldistance=2.2
+    ];
+
+    hotels -> hotel_stats [
+        label="1 : 1",
+        taillabel="1",
+        headlabel="1",
+        labeldistance=2.2
+    ];
+}
